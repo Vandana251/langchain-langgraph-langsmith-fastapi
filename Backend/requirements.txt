@@ -1,0 +1,16 @@
+# Web server & schema validation
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# LangChain, LangGraph & LangSmith ecosystem
+langchain
+langchain-core
+langchain-google-genai
+langchain-groq
+langchain-text-splitters
+langchain-huggingface
+langgraph
+langsmith
+sentence-transformers
