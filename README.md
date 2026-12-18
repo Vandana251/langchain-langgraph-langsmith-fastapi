@@ -20,7 +20,7 @@ A single-file **FastAPI** web application and interactive AI command dashboard b
 ## Project Structure
 
 ```text
-Vandana_College/
+Vandana LangChain_LangGraph_LangSmith/
 ├── Backend/
 │   ├── main.py              # Single-file FastAPI backend + web dashboard UI
 │   └── requirements.txt     # Python dependencies
